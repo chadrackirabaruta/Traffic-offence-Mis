@@ -1,0 +1,19 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local.php
+*.log
+
+# Dependencies and editor state
+/vendor/
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+
+# Never commit operational data or screenshots
+/database/*.sql
+!/database/schema.sql
+/screenshots/
+/Sample User Roles Login Details.txt
