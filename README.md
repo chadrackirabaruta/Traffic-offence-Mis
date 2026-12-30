@@ -52,15 +52,10 @@ Do not configure real payment or SMS credentials for a portfolio demonstration.
 
 This is legacy source for review and learning, not a production-ready traffic enforcement system. It contains legacy MD5 password handling and direct SQL queries, and requires authentication, authorization, input validation, session and payment-flow hardening. No live data, database dumps, account passwords, screenshots or API credentials are included. TLS certificate verification is enabled for SMS requests. PHP runtime and database end-to-end testing were not performed during this import.
 
-## Attribution
+## Project origin
 
-Based on [Smart Traffic Fine Management System](https://github.com/samithawijesekara/2.2-Project-Smart-Traffic-Fine-Management-System). The source archive credits the original contributors:
+This portfolio adaptation is based on the [Smart Traffic Fine Management System](https://github.com/samithawijesekara/2.2-Project-Smart-Traffic-Fine-Management-System). Original authorship is credited in the [upstream project documentation](https://github.com/samithawijesekara/2.2-Project-Smart-Traffic-Fine-Management-System#team-members).
 
-- [Lakshitha Dhyan](https://github.com/Lakshitha99)
-- [Chathura Ranasinghe](https://github.com/chathuralalinda)
-- [Dasuni Udugama](https://github.com/DasuniMaheshika)
-- [Samitha Wijesekara](https://github.com/samithawijesekara)
-
-The adapted source includes changes to offence reporting, ticket management, notifications and payments relative to the upstream repository. Original authorship and third-party library notices remain with their respective contributors. Published with the repository owner's confirmed permission; no new license is asserted.
+The adapted source includes changes to offence reporting, ticket management, notifications and payments. Original authorship and third-party library notices remain with their respective contributors; no new license is asserted.
 
 Portfolio: [Chadrack Irabaruta](https://github.com/chadrackirabaruta).
